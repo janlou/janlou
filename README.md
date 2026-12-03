@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="decia_icon.png" alt="Decia Logo" width="88" />
+<img src="decia_vector.png" alt="Decia Logo" width="88" />
 
 # Hey, I'm Janlou 👋
 
