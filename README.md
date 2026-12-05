@@ -1,31 +1,22 @@
 <div align="center">
 
-<img src="decia_vector.png" alt="Decia Logo" width="88" />
+<img src="decia_vector.png" alt="Decia Logo" width="76" />
 
 # Hey, I'm Janlou 👋
 
 **Building fast, lightweight, and token-efficient AI tools in Rust.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/janlou)
-[![Focus](https://img.shields.io/badge/Focus-Rust%20%7C%20Tauri%20%7C%20AI%20Agents-orange.svg)](#featured-projects)
+[![GitHub](https://img.shields.io/badge/GitHub-janlou-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/janlou)
+[![Telegram](https://telegram-badge.vercel.app/api/telegram-badge?channelId=@DeciaAi&style=flat-square)](https://t.me/DeciaAi)
 
-</div>
+<br/>
 
----
+| Project | Description |
+| :--- | :--- |
+| **[Decia](https://github.com/janlou/Decia)** | **Speed by Decision, Power by LLM** — A fast, token-efficient desktop AI coding & automation agent. |
 
-I build privacy-first desktop applications and developer tools designed to **maximize execution speed**, **cut AI token costs**, and run smoothly even on modest hardware.
+<br/>
 
-## Featured Projects
-
-### [Decia](https://github.com/janlou/Decia)
-> **Speed by Decision, Power by LLM**
-
-A fast, token-efficient desktop AI coding & automation agent built with **Rust**, **Axum**, **SQLite**, and **Tauri v2**.
-
----
-
-<div align="center">
-
-*More open-source tools coming soon.*
+<sub>More open-source tools coming soon.</sub>
 
 </div>
