@@ -7,7 +7,7 @@
 **Building fast, lightweight, and token-efficient AI tools in Rust.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-janlou-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/janlou)
-[![Telegram](https://telegram-badge.vercel.app/api/telegram-badge?channelId=@DeciaAi&style=flat-square)](https://t.me/DeciaAi)
+[![Telegram](https://img.shields.io/badge/Telegram-@DeciaAi-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DeciaAi)
 
 <br/>
 
