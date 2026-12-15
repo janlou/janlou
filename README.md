@@ -14,7 +14,7 @@
 | Project | Description |
 | :--- | :--- |
 | **[Decia](https://github.com/janlou/Decia)** | **Speed by Decision, Power by LLM** — A fast, token-efficient desktop AI coding & automation agent. |
-| **[Decia-Kroma](https://github.com/janlou/)** | **Soon** — No description ready yet. |
+| **[Decia-Kroma](https://github.com/janlou/)** | **NEW!** — Headless image editing engine and MCP server built in pure Rust for AI agents. |
 
 <br/>
 
